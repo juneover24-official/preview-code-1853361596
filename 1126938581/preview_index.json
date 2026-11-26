@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1126938581",
-  "updated_at": "2026-11-26T08:56:19+00:00",
+  "updated_at": "2026-11-26T08:59:43+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -37,6 +37,13 @@
       "thumb": "Kt不急の一起过冬天_蓝ios27.bdi_py_26_light_thumb.png",
       "full": "Kt不急の一起过冬天_蓝ios27.bdi_py_26_light_thumb.png",
       "file_id": "6fae49bb960aca919405347b31b433ee"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Kt不急の一起过冬天_白ios27.bdi",
+      "thumb": "Kt不急の一起过冬天_白ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の一起过冬天_白ios27.bdi_py_26_light_thumb.png",
+      "file_id": "2a6c8ba158be982477750d212da636d4"
     }
   ]
 }
