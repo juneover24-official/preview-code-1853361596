@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1129609239",
-  "updated_at": "2026-12-06T08:02:57+00:00",
+  "updated_at": "2026-12-06T08:04:17+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -25,13 +25,6 @@
       "file_id": "c45f17a31d4c29179ebded7eae894bf7"
     },
     {
-      "name": "kt不急",
-      "file": "Kt不急の小小咖啡馆_白ios27.bdi",
-      "thumb": "Kt不急の小小咖啡馆_白ios27.bdi_py_26_light_thumb.png",
-      "full": "Kt不急の小小咖啡馆_白ios27.bdi_py_26_light_thumb.png",
-      "file_id": "55a6195c4b09e773d4cc1b83c4b05770"
-    },
-    {
       "name": "Kt不急の小小咖啡馆_白",
       "file": "Kt不急の小小咖啡馆_白.bds",
       "thumb": "Kt不急の小小咖啡馆_白.bds_py_26_light_thumb.png",
@@ -44,6 +37,13 @@
       "thumb": "Kt不急の小小咖啡馆_粉.bds_py_26_light_thumb.png",
       "full": "Kt不急の小小咖啡馆_粉.bds_py_26_light_thumb.png",
       "file_id": "2d0b495d0307af7a7ed4c3862a76aac6"
+    },
+    {
+      "name": "kt不急",
+      "file": "Kt不急の小小咖啡馆_白ios27.bdi",
+      "thumb": "Kt不急の小小咖啡馆_白ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の小小咖啡馆_白ios27.bdi_py_26_light_thumb.png",
+      "file_id": "55a6195c4b09e773d4cc1b83c4b05770"
     }
   ]
 }
