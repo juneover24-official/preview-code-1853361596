@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1129609239",
-  "updated_at": "2026-12-06T08:05:47+00:00",
+  "updated_at": "2026-12-11T09:02:24+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -44,6 +44,13 @@
       "thumb": "Kt不急の小小咖啡馆_粉ios27.bdi_py_26_light_thumb.png",
       "full": "Kt不急の小小咖啡馆_粉ios27.bdi_py_26_light_thumb.png",
       "file_id": "c45f17a31d4c29179ebded7eae894bf7"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Kt不急の烟火大会_黄ios27.bdi",
+      "thumb": "Kt不急の烟火大会_黄ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の烟火大会_黄ios27.bdi_py_26_light_thumb.png",
+      "file_id": "934f537280f2588f69a8c60e55ddcece"
     }
   ]
 }
