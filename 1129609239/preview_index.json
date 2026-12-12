@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1129609239",
-  "updated_at": "2026-12-12T11:51:21+00:00",
+  "updated_at": "2026-12-12T11:51:35+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -65,6 +65,13 @@
       "thumb": "Kt不急の泥嚎早上坏_蓝ios27.bdi_py_26_light_thumb.png",
       "full": "Kt不急の泥嚎早上坏_蓝ios27.bdi_py_26_light_thumb.png",
       "file_id": "58927b1c13cec49bf61340d3ef3cd5e3"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Kt不急の泥嚎早上坏_白ios27.bdi",
+      "thumb": "Kt不急の泥嚎早上坏_白ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の泥嚎早上坏_白ios27.bdi_py_26_light_thumb.png",
+      "file_id": "e5eff9572987ced9e66d6a57468d09bb"
     }
   ]
 }
