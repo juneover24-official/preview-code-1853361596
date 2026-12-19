@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1129609239",
-  "updated_at": "2026-12-19T09:26:38+00:00",
+  "updated_at": "2026-12-19T09:27:08+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -79,6 +79,13 @@
       "thumb": "Kt不急の恰一口蜜瓜_绿ios27.bdi_py_26_light_thumb.png",
       "full": "Kt不急の恰一口蜜瓜_绿ios27.bdi_py_26_light_thumb.png",
       "file_id": "ddbfc0c058300b4446550cd55b1c2e54"
+    },
+    {
+      "name": "kt不急",
+      "file": "Kt不急の恰一口蜜瓜_黄ios27.bdi",
+      "thumb": "Kt不急の恰一口蜜瓜_黄ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の恰一口蜜瓜_黄ios27.bdi_py_26_light_thumb.png",
+      "file_id": "bf90dc27441b02a34c47179706b31a6a"
     }
   ]
 }
