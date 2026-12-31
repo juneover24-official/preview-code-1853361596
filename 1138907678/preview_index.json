@@ -1,7 +1,7 @@
 {
   "qq_number": "1853361596",
   "group_number": "1138907678",
-  "updated_at": "2026-12-31T09:37:02+00:00",
+  "updated_at": "2026-12-31T09:37:44+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "Kt不急の猫猫甜品店_红ios27.bdi_py_26_light_thumb.png",
       "full": "Kt不急の猫猫甜品店_红ios27.bdi_py_26_light_thumb.png",
       "file_id": "b6cdc882c1e4d513d108ca8d3cda0bac"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "Kt不急の猫猫甜品店_黄ios27.bdi",
+      "thumb": "Kt不急の猫猫甜品店_黄ios27.bdi_py_26_light_thumb.png",
+      "full": "Kt不急の猫猫甜品店_黄ios27.bdi_py_26_light_thumb.png",
+      "file_id": "90d502cd6541e32d3557c24474c26897"
     }
   ]
 }
